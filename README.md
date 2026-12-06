@@ -1098,3 +1098,7 @@ python tests/test_integrity.py
   <b>MEDENİYET ATLASI (CIVILIZATION ATLAS)</b> &copy; 2026 &bull; <i>Dünya uluslarını ruhlarıyla tanımak, gerçeği tüm katmanlarıyla anlamak.</i><br/>
   <i>«İnsan bilmediğinin düşmanıdır; tanıdıkça sever ve anlar.»</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
